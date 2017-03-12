@@ -27,9 +27,8 @@ Tomando por base o contexto do sistema, foram identificados os seguintes requisi
 |Identificador |Descrição |Prioridade |Depende de
 |---|---|---|---|
 |RF01|O Sistema deve realizar o cadastro dos alunos e professores de acordo com todos os dados necessários afim de guardar esses dados para consulta e manipulação dos dados e aulas.|Alta|RN01|
-|---|---|---|---|
+|----|----|----|----|
 |RF02|O Sistema deve disponibilizar os cursos disponíveis, os professores e suas respectivas matérias.|Alta|RF01,RF06|
-|---|---|---|---|
 |RF03|O Sistema deve associar os alunos aos seus professores e matérias no qual estão matriculados.|Médio|RF01,R10|
 |---|---|---|---|
 |RF04|O Sistema deve realizar o controle das finanças na medida em que os alunos são matriculados demonstrando o quanto a organização está rendendo e deve controlar os gastos com professores e materiais.|Alta|RN05,RN01|
