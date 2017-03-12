@@ -70,3 +70,12 @@ Tomando por base o contexto do sistema, foram identificados os seguintes requisi
 
 |Identificador |Descrição |Categoria |Escopo |Prioridade |Depende de
 |---|---|---|---|---|---|
+|RNF01|O acesso as finanças devem ser liberadas somente para o administrador do curso, e os professores só poderão ter acesso somente aos seus rendimentos.|Segurança de acesso|Sistema|Alto||
+|---|---|---|---|---|---|
+|RNF02|A consulta das matérias, horários, cursos e planos poderão estar disponíveis na internet. |Portabilidade|Funcionalidade|Médio||
+|---|---|---|---|---|---|
+|RNF03|O Sistema de cadastro dos alunos e dos professores deve estar integrado com o sistema de disponibilização de horários e matérias, junto com a informação se as turmas já estão cheias|Interoperabilidade|Funcionalidade|Alto||
+|---|---|---|---|---|---|
+|RNF04|O Sistema deve está sempre atualizado com o data atual afim de verificar se haverá algum evento no dia ou nos dias próximos e para verificar se os pagamentos dos alunos e dos professores estão em dia.|Eficiência de tempo|Funcionalidade|Alto||
+|---|---|---|---|---|---|
+|RNF05|O Sistema haverá três tipos de acessos diferentes: administrador, professores e alunos.|tolerância a falhas|Confiabilidade|Alta||
