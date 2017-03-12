@@ -14,7 +14,7 @@ O meta requer um sistema que controle o sistema acadêmico deles. A função da 
 Os valores variam de aula para aula e de escolha pra escolha, cada projeto possui seu preço, ou seja o Meta total possui um preço fixo, pois são aulas fixas, bem como as aulas preparatórias para provas de vestibulares, pois também possui um planejamento fixo, pois vai de acordo com a data e o cronograma da prova. Já as aulas particulares, o preço vai depender de quantas aulas o cliente vai querer, e de que matéria ele irá escolher.
 
 Para o cliente se iterar totalmente sobre o curso, ele precisa de tais informações: Horários diários de aulas, professor que irá coordenar e dar as aulas do curso, material que irá receber para as aulas, duração das aulas e do curso, matéria que será abordada nas aulas.
-Sobre o cliente, é necessário saber: Nome, idade, período em que está cursando na escola (se está), CPF (seu ou do responsável), interesse nos cursos (em qual quer cursar), caso haja um responsável pela pessoa é necessário adquirir os dados dele para o pagamento (Nome, CPF, RG).
+Sobre o cliente, é necessário saber: Nome, idade, período em que está cursando na escola (se está), CPF (seu ou do responsável), comprovante de residencia, interesse nos cursos (em qual quer cursar), caso haja um responsável pela pessoa é necessário adquirir os dados dele para o pagamento (Nome, CPF, RG).
 
 No site será possível ter acesso aos cursos oferecidos pelo Meta, bem como apresentação dos professores e administradores, e também poderão ter acesso detalhado dos cursos que estão ativos, ou seja, horário de aulas e cronograma dos cursos.
 
