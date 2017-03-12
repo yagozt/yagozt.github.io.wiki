@@ -36,7 +36,8 @@ Tomando por base o contexto do sistema, foram identificados os seguintes requisi
 
 **Regras de negócio**
 
-|Identificador |Descrição |Prioridade |Depende de
+|Identificador |Descrição |Prioridade |Depende de|
+|---|---|---|---|
 |RN01|Para realizar o cadastros dos alunos e professores, todos os dados obrigatórios devem ser informados para finalizar o cadastro. Para os alunos: Nome, RG, CPF, Comprovante de residencia, Forma de pagamento. Para os professores: Nome, RG, CPF, Comprovante de residencia, certificados, horários e matérias ofertadas.|Alta||
 |RN02|O Sistema deve somente cadastrar alunos em matérias que tem professores e horários disponíveis|Alta||
 |RN03|O Sistema deve gerar uma matrícula diferente para cada aluno e para cada professor, o formato da matrícula de aluno e professor devem ser diferentes.|Alta||
@@ -52,6 +53,7 @@ Tomando por base o contexto do sistema, foram identificados os seguintes requisi
 **Requisitos Não Funcionais**
 
 |Identificador |Descrição |Categoria |Escopo |Prioridade |Depende de
+|---|---|---|---|---|---|
 |RNF01|O acesso as finanças devem ser liberadas somente para o administrador do curso, e os professores só poderão ter acesso somente aos seus rendimentos.|Segurança de acesso|Sistema|Alto||
 |RNF02|A consulta das matérias, horários, cursos e planos poderão estar disponíveis na internet. |Portabilidade|Funcionalidade|Médio||
 |RNF03|O Sistema de cadastro dos alunos e dos professores deve estar integrado com o sistema de disponibilização de horários e matérias, junto com a informação se as turmas já estão cheias|Interoperabilidade|Funcionalidade|Alto||
