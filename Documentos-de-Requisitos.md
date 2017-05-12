@@ -51,6 +51,7 @@ Tomando por base o contexto do sistema, foram identificados os seguintes requisi
 |RN06|Poderá haver o cadastro de alunos via internet caso sejam maiores de 18 anos.|Alto||
 |RN07|Os alunos deverão ter no mínimo o primeiro ano do ensino médio para se inscreverem nos cursos.|Alto||
 |RN08|O Sistema deverá impedir o cadastro de alunos em turmas lotadas.|alta||
+|RN09|Caso o aluno matriculado deseje cancelar sua matrícula, o valor devolvido será apenas 60% do valor pago.|Alta||
 
 **Requisitos Não Funcionais**
 
