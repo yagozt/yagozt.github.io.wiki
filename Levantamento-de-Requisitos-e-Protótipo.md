@@ -42,3 +42,6 @@ Programa proposto: Sistema acadêmico personalizado.<br>
 * Controle de faltas é feito no curso? <br>
 * Desejaria que os alunos tivessem como? <br>
 * Qual sua expectativa para o tempo de realização do projeto?<br> 
+
+Áudio da entrevista
+Link para acesso da entrevista: https://github.com/yagozt/yagozt.github.io/blob/master/entrevista.opus
