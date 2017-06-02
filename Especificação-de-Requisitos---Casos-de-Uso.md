@@ -38,3 +38,6 @@
 |**Efetuar nova matrícula**||1. Funcionário Seleciona o aluno.<br>2. Funcionário seleciona o curso.<br>3. O Sistema verifica disponibilidade de turma.<br>4. O Sistema calcula valor de matrícula.<br>5. O Sistema associa o aluno a turma.<br>6. O Sistema gera número de matrícula para o aluno.<br>7. O Cliente realiza o caso de uso “Efetuar Pagamento”.<br>8. O Sistema informa que a matrícula foi realizada com sucesso.|
 |**Consultar dados matrícula**||1. O Funcionário seleciona a matrícula que deseja consultar.<br>2. Os dados da matrícula são apresentados.|
 |**Cancelar matrícula**||1. O Funcionário seleciona a matrícula que deseja cancelar.<br>2. O Sistema apresenta os dados da matrícula que será cancelada e pede confirmação.<br>3. A matrícula selecionada é excluída.<br>4. Se o cliente já tiver pago, o dinheiro é devolvido.|
+
+Casos de Uso:
+https://github.com/yagozt/yagozt.github.io/blob/master/casos_de_uso
