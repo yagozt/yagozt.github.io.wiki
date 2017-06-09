@@ -1,5 +1,11 @@
 # Diagrama de Classes
 
+**Registro de alterações**
+
+Versão |Responsável |Data |Alterações|
+|---|---|---|---|
+|1.0|Gabriel Viggiano|08/06|Revisão do diagrama|
+
 ![Diagrama de Classes](https://github.com/yagozt/yagozt.github.io/blob/master/SisAcademicoDiagram2.png)
 
 # Descrição Sucinta:
