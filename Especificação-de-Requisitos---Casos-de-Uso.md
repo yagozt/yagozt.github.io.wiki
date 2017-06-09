@@ -18,15 +18,6 @@
 ![](https://raw.githubusercontent.com/yagozt/yagozt.github.io/master/DCasosdeUso.png)
 
 
-|Caso de Uso|Ações possíveis|Observações|Requisitos|Classes|
-|---|---|---|---|---|
-|Cadastrar Professor|I,A,C,E|[I]Informar: Nome, CPF, Data de Nascimento, Formação.<br>[E]Não excluir professor se tiver turma e disciplina relacionada.||Professor, Turma|
-|Cadastrar Alunos|I,A,C,E|[I]Informar: Nome, CPF, Data de Nascimento, Escolaridade.<br>[E]Excluir aluno da turma que estiver relacionada.||Aluno, Turma|
-|Cadastrar Sala|I,A,C,E|[I]Informar: Número, Quantidade. <br>[E]Não excluir sala se tiver turma relacionada.||Sala, Turma|
-|Cadastrar Disciplina|I,A,C,E|[I]Informar: Nome, Carga horaria.||Disciplina|
-|Cadastrar Curso|I,A,C,E|[I]Informar: Nome, Duração, Quantidade suportada.<br>[E]Não excluir Curso se tiver turma relacionada.||Curso, Turma|
-|Cadastrar Patrimônio|I,A,C,E|[I]Informar: Nome, Quantidade, Data de aquisição, valor unitário.||Patrimônio|
-
 **Subsistema: Gestão**<br>
 **Caso de uso Efetuar Matrícula**
 
