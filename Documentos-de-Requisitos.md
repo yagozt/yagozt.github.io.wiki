@@ -4,8 +4,8 @@
 Registro de alterações:
 |Versão|Responsável|Data|Alterações|
 |---|---|---|---|
-|2.0|Gabriel Viggiano|08/06|Requisitos funcionais (adição e complementação), Requisitos de Negócio (adição e complementação, Requisitos não Funcionais (adição e complementação)|
-|1.0|Gabriel Viggiano|17/05|Adição e edição Protótipos e Entrevista|
+|2.0|Gabriel Viggiano|08/06|Requisitos funcionais (adição e complementação), Requisitos de Negócio (adição e complementação, Requisitos não Funcionais (adição e complementação)||
+|1.0|Gabriel Viggiano|17/05|Adição e edição Protótipos e Entrevista||
 
 ### 1. Introdução
 Este documento apresenta os requisitos de usuário do sistema Meta Soluções em Educação e está organizado da seguinte forma: a seção 2 contém uma descrição do propósito do sistema; a seção 3 apresenta uma descrição do mini mundo apresentando o problema; e a seção 4 apresenta a lista de requisitos de usuário levantados junto ao cliente.
