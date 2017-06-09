@@ -3,7 +3,8 @@
 **Projeto**: Sistema Acadêmico
  
 **Registro de Alterações**
-|Versão |Responsável |Data |Alterações
+
+Versão |Responsável |Data |Alterações|
 |---|---|---|---|
 |1.0|Gabriel Viggiano|17/05|Adição e edição Protótipos e Entrevista|
 |2.0|Gabriel Viggiano|08/06|Requisitos funcionais (adição e complementação), Requisitos de Negócio (adição e complementação, Requisitos não Funcionais (adição e complementação)|
