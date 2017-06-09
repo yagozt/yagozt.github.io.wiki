@@ -3,7 +3,7 @@
 Versão |Responsável |Data |Alterações|
 |---|---|---|---|
 |1.0|Gabriel Viggiano e Yago|08/06|Reestruturamento da página|
-|1.1|Gabriel Viggiano|08/06|Adição e conserto de conteúdo|
+|1.1|Gabriel Viggiano e Yago|08/06|Adição e conserto de conteúdo|
 
 ### Identificação dos Subsistemas
 ![Subsistemas](https://raw.githubusercontent.com/yagozt/yagozt.github.io/master/SubSistemasxml.png)
