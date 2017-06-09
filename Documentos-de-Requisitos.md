@@ -1,7 +1,8 @@
 ## Documento de Requisitos
 
 **Projeto**: Sistema Acadêmico
-Registro de alterações:
+
+###Registro de alterações:
 |Versão|Responsável|Data|Alterações|
 |---|---|---|---|
 |2.0|Gabriel Viggiano|08/06|Requisitos funcionais (adição e complementação), Requisitos de Negócio (adição e complementação, Requisitos não Funcionais (adição e complementação)||
