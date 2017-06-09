@@ -91,7 +91,31 @@ bem como reuniões pedagógicas e administrativas.
 |**Agendar nova reunião**|1 – Todas as salas ocupadas no horário escolhido.|a. Uma mensagem de erro é exibida informando que não há salas disponíveis para o horário escolhido.<br>b. Informa a disponibilidade das salas e um horário mais próximo do escolhido para realização da reunião.<br>c. O sistema envia um aviso para confirmação do desejo de troca de horário, de acordo com o que foi proposto.<br>d. Se sim, o sistema envia o e-mail de confirmação para os remetentes e cobra a confirmação de presença.<br>e. Se não, o sistema volta para o início do agendamento.|
 |**Cancelar reunião**|2 – Participantes da reunião não confirmaram presença.|a. Caso o sistema não receba 80% das confirmações, a reunião é cancelada automaticamente.<br>b. Se cancelada, o sistema envia um aviso de agendar novamente a reunião.|
 
+**Subsistema:** Gestão<br>
+**Caso de uso:** Cadastrar sala
 
+**Descrição sucinta:** Este caso de uso é responsável pela realização do cadastramento de uma nova sala.
+# Fluxos de Eventos Normais
+
+|Nome do fluxo|Precondição|Descrição|
+|---|---|---|
+|Cadastrar nova sala||1-	Funcionário seleciona a opção de cadastramento de sala.2-	Funcionário preenche os dados da nova sala (Número, Quantidade de alunos que cabem, patrimônio)3-	O sistema verifica se os dados obrigatórios foram preenchidos.4-	O sistema valida a sala, e a coloca em disponibilidade.|
+Consultar dados da sala
+1-	O funcionário seleciona a sala que deseja consultar
+2-	Os dados da sala são apresentados.
+
+Excluir sala
+1-	O funcionário seleciona a sala que deseja excluir.
+2-	O sistema apresenta os dados da sala e pede confirmação de exclusão.
+3-	O sistema verifica se a sala está associada a algum curso/turma/disciplina.
+4-	Caso esteja associado, a sala não poderá ser excluída.
+5-	Caso não tenha nada associado, a sala é excluída.
+
+Fluxos de Eventos de Exceção
+Cadastrar nova sala
+1-	Sala já existente
+a.	Uma mensagem de erro é exibida.
+b. Uma mensagem aparece perguntando se o funcionário deseja excluir/substituir a sala já existente.
 
 Casos de Uso:
 https://github.com/yagozt/yagozt.github.io/blob/master/casos_de_uso
