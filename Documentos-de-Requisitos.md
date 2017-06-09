@@ -70,3 +70,4 @@ Tomando por base o contexto do sistema, foram identificados os seguintes requisi
 |RNF05|No Sistema haverá três tipos de acessos diferentes: administrador, professores e alunos.|tolerância a falhas|Confiabilidade|Alta||
 |RNF06|O sistema atualizará e arquivará os dados de 1 em 1 mês, gerando relatório de uso e de contabilidade.|Segurança|Alta||
 |RNF07|O sistema aplicará uma varredura junto ao administrador a cada semana para deletar arquivos e dados desnecessários|Manutenção|Média||
+|RNFO8|O sistema aplicará uma varredura nos logins que não são acessados a mais de 3 meses|Manutenção|Média||
