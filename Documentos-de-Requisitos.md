@@ -68,3 +68,5 @@ Tomando por base o contexto do sistema, foram identificados os seguintes requisi
 |RNF03|O Sistema deverá ter uma integração com a disponibilidade de horários e matérias, junto com a informação se as turmas já estão cheias|Interoperabilidade|Funcionalidade|Alto||
 |RNF04|O Sistema deve estar sempre atualizado com o data atual, afim de verificar se haverá algum evento no dia ou nos dias próximos e para verificar se os pagamentos dos alunos e dos professores estão em dia.|Eficiência de tempo|Funcionalidade|Alto||
 |RNF05|No Sistema haverá três tipos de acessos diferentes: administrador, professores e alunos.|tolerância a falhas|Confiabilidade|Alta||
+|RNF06|O sistema atualizará e arquivará os dados de 1 em 1 mês, gerando relatório de uso e de contabilidade.|Segurança|Alta||
+|RNF07|O sistema aplicará uma varredura junto ao administrador a cada semana para deletar arquivos e dados desnecessários|Manutenção|Média||
