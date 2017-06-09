@@ -42,23 +42,21 @@ Tomando por base o contexto do sistema, foram identificados os seguintes requisi
 
 |Identificador |Descrição |Prioridade |Depende de|
 |---|---|---|---|
-|RN01|Para realizar o cadastros dos alunos e professores, todos os dados obrigatórios devem ser informados para finalizar o cadastro. Para os alunos: Nome, RG, CPF, Comprovante de residencia, Forma de pagamento. Para os professores: Nome, RG, CPF, Comprovante de residencia, certificados, horários e matérias ofertadas.|Alta||
-|RN02|O Sistema deve somente cadastrar alunos em matérias que tem professores e horários disponíveis|Alta||
+|RN01|Para realizar o cadastros dos alunos e professores, todos os dados obrigatórios devem ser informados para finalizar o cadastro. Para os alunos: Nome, RG, CPF, Comprovante de residência, Forma de pagamento. Para os professores: Nome, RG, CPF, Comprovante de residência, certificados, horários e matérias ofertadas.|Alta||
+|RN02|O Sistema deve somente cadastrar alunos em turmas que há professores e horários disponíveis|Alta||
 |RN03|O Sistema deve gerar uma matrícula diferente para cada aluno e para cada professor, o formato da matrícula de aluno e professor devem ser diferentes.|Alta||
 |RN04|O aluno deve ter no mínimo uma matéria para estar no curso.|Alta||
-|RN5|As formas de pagamento dos alunos poderá ser via boletos, cheques e debitado em conta.|Alta||
-|RN05|O pagamento para os professores poderá ser via cheque, em dinheiro e deposito em conta.|Alta||
-|RN06|Poderá haver o cadastro de alunos via internet caso sejam maiores de 18 anos.|Alto||
-|RN07|Os alunos deverão ter no mínimo o primeiro ano do ensino médio para se inscreverem nos cursos.|Alto||
-|RN08|O Sistema deverá impedir o cadastro de alunos em turmas lotadas.|alta||
-|RN09|Caso o aluno matriculado deseje cancelar sua matrícula, o valor devolvido será apenas 60% do valor pago.|Alta||
+|RN05|O pagamento para os professores será através de transferência bancária, apenas.|Alta||
+|RN06|Poderá haver o cadastro de alunos via internet caso sejam maiores de 18 anos, o cadastro não implica em matrícula no curso, apenas interesse.|Alto||
+|RN07|Os alunos deverão ter no mínimo o primeiro ano do ensino médio para se inscreverem nos cursos preparatórios.Aula particular não há restrição de idade .|Alto||
+|RN08|Caso o aluno matriculado desejar cancelar sua matrícula, o valor devolvido será apenas 60% do valor pago (caso as aulas já tenham começado, caso contrário e dentro de um tempo estipulado o dinheiro poderá ser devolvido integralmente.|Alta||
 
 **Requisitos Não Funcionais**
 
 |Identificador |Descrição |Categoria |Escopo |Prioridade |Depende de
 |---|---|---|---|---|---|
-|RNF01|O acesso as finanças devem ser liberadas somente para o administrador do curso, e os professores só poderão ter acesso somente aos seus rendimentos.|Segurança de acesso|Sistema|Alto||
-|RNF02|A consulta das matérias, horários, cursos e planos poderão estar disponíveis na internet. |Portabilidade|Funcionalidade|Médio||
+|RNF01|Apenas o administrador terá acesso a contabilidade do curso. Os professores terão acesso a contabilidade pessoal.|Segurança de acesso|Sistema|Alto||
+|RNF02|A consulta das matérias, horários, cursos e planos estarão disponíveis na internet. |Portabilidade|Funcionalidade|Médio||
 |RNF03|O Sistema deverá ter uma integração com a disponibilidade de horários e matérias, junto com a informação se as turmas já estão cheias|Interoperabilidade|Funcionalidade|Alto||
-|RNF04|O Sistema deve está sempre atualizado com o data atual afim de verificar se haverá algum evento no dia ou nos dias próximos e para verificar se os pagamentos dos alunos e dos professores estão em dia.|Eficiência de tempo|Funcionalidade|Alto||
-|RNF05|O Sistema haverá três tipos de acessos diferentes: administrador, professores e alunos.|tolerância a falhas|Confiabilidade|Alta||
+|RNF04|O Sistema deve estar sempre atualizado com o data atual, afim de verificar se haverá algum evento no dia ou nos dias próximos e para verificar se os pagamentos dos alunos e dos professores estão em dia.|Eficiência de tempo|Funcionalidade|Alto||
+|RNF05|No Sistema haverá três tipos de acessos diferentes: administrador, professores e alunos.|tolerância a falhas|Confiabilidade|Alta||
