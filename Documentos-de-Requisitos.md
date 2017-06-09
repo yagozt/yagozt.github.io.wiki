@@ -49,7 +49,7 @@ Tomando por base o contexto do sistema, foram identificados os seguintes requisi
 |RN05|O pagamento para os professores será através de transferência bancária, apenas.|Alta||
 |RN06|Poderá haver o cadastro de alunos via internet caso sejam maiores de 18 anos, o cadastro não implica em matrícula no curso, apenas interesse.|Alto||
 |RN07|Os alunos deverão ter no mínimo o primeiro ano do ensino médio para se inscreverem nos cursos preparatórios.Aula particular não há restrição de idade .|Alto||
-|RN08|Caso o aluno matriculado desejar cancelar sua matrícula, o valor devolvido será apenas 60% do valor pago (caso as aulas já tenham começado, caso contrário e dentro de um tempo estipulado o dinheiro poderá ser devolvido integralmente.|Alta||
+|RN08|Caso o aluno matriculado desejar cancelar sua matrícula, o valor devolvido será apenas 60% do valor pago caso as aulas já tenham começado, caso contrário e dentro de um tempo estipulado o dinheiro poderá ser devolvido integralmente.|Alta||
 
 **Requisitos Não Funcionais**
 
