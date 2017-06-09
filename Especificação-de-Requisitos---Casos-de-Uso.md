@@ -12,10 +12,10 @@
 |---|---|
 |Funcionário|Representa funcionário do cursinho em que trabalham para tratar todas as informações da instituição.|
 |Professor|Representa os professores da instituição.|
-|Diretor|Representa o  responsável pela instituição com acesso a todos os dados e relatórios.|
+|Administrador|Representa o  responsável pela instituição com acesso a todos os dados e relatórios.|
 
 ### Subsistema Gestão
-![](https://raw.githubusercontent.com/yagozt/yagozt.github.io/master/DCasosdeUso.png)
+![](https://raw.githubusercontent.com/yagozt/yagozt.github.io/master/DCasosdeUso2.png)
 
 
 **Subsistema: Gestão**<br>
@@ -83,6 +83,8 @@ bem como reuniões pedagógicas e administrativas.
 |---|---|---|
 |**Agendar nova reunião**|1 – Todas as salas ocupadas no horário escolhido.|a. Uma mensagem de erro é exibida informando que não há salas disponíveis para o horário escolhido.<br>b. Informa a disponibilidade das salas e um horário mais próximo do escolhido para realização da reunião.<br>c. O sistema envia um aviso para confirmação do desejo de troca de horário, de acordo com o que foi proposto.<br>d. Se sim, o sistema envia o e-mail de confirmação para os remetentes e cobra a confirmação de presença.<br>e. Se não, o sistema volta para o início do agendamento.|
 |**Cancelar reunião**|2 – Participantes da reunião não confirmaram presença.|a. Caso o sistema não receba 80% das confirmações, a reunião é cancelada automaticamente.<br>b. Se cancelada, o sistema envia um aviso de agendar novamente a reunião.|
- 
+
+
+
 Casos de Uso:
 https://github.com/yagozt/yagozt.github.io/blob/master/casos_de_uso
