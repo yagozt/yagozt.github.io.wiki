@@ -26,17 +26,18 @@ Tomando por base o contexto do sistema, foram identificados os seguintes requisi
 
 |Identificador |Descrição |Prioridade |Depende de
 |---|---|---|---|
-|RF01|O Sistema deve realizar o cadastro dos alunos e professores de acordo com todos os dados necessários afim de guardar esses dados para consulta e manipulação dos dados e aulas.|Alta|RN01|
-|RF02|O Sistema deve disponibilizar os cursos disponíveis, os professores cadastrados e suas respectivas matérias.|Alta|RF01,RF06|
-|RF03|O Sistema deve associar o aluno aos seus professores e matérias no qual estão matriculados.|Médio|RF01,R10|
-|RF04|O Sistema deve realizar o controle das finanças na medida em que os alunos são matriculados demonstrando o quanto a organização está rendendo e deve controlar os gastos com professores e materiais.|Alta|RN05,RN01|
-|RF05|O Sistema deve demonstrar os professores, matérias e horários disponíveis de acordo com os professores registrados e os planos ofertados.|Médio|RF03,RF02|
-|RF06|O Sistema deve controlar se as turmas estão lotadas e informar para o aluno no momento em que for realizar o cadastro.|Alto|RF05|
-|RF07|O Sistema deve informar aos alunos e também aos professores qualquer aviso que a instituição desejar realizar, tanto como avisos particulares ou avisos para o geral (alunos e/ou professores), como datas que não haverão aulas, pagamentos atrasados , novos matérias disponibilizados, etc..|Médio|RN09|
-|RF08|O Sistema poderá realizar consultas e manipulação dos dados dos alunos,professores e aulas.|Alta|RF01,RN01|
-|RF09|O Sistema deve realizar o cadastro das turmas informando a data de inicio, a data de termino e os professores responsáveis.|Alto|RF05,RN02|
-|RF10|O Sistema deve alocar o professor a determinada turma para um determinado curso|Alto|RF01,RNF03|
-|RF11|O Sistema poderá gerar relatórios de como está o progresso das turmas.|Baixo||
+|RF01|Eu, como administrador, devo realizar o cadastro dos professores de acordo com todos os dados necessários afim de guardar esses dados para consulta, manipulação de dados, aulas e pagamentos.|Alta|RN01|
+|RF02|Eu, como funcionário, devo realizar o cadastro dos alunos de acordo com todos os dados necessários afim de guardar esses dados para consulta e manipulação dos dados e aulas.|Alta|RN01|
+|RF03|Eu, como funcionário, devo disponibilizar os cursos disponíveis, os professores cadastrados e suas respectivas matérias.|Alta|RF01,RF06|
+|RF04|Eu, como funcionário, devo associar o aluno aos seus professores e matérias no qual estão matriculados.|Médio|RF01,R10|
+|RF05|Eu, como administrador, devo realizar o controle das finanças na medida em que os alunos são matriculados demonstrando o quanto a organização está rendendo e deve controlar os gastos com professores e materiais.|Alta|RN05,RN01|
+|RF06|Eu, como funcionário, devo demonstrar os professores, matérias e horários disponíveis de acordo com os professores registrados e os planos ofertados.|Médio|RF03,RF02|
+|RF07|Eu, como funcionário, devo controlar se as turmas estão lotadas e o sistema informar para o aluno no momento em que for realizar o cadastro.|Alto|RF05|
+|RF08|Eu, como administrador, devo informar aos alunos e também aos professores qualquer aviso que a instituição desejar realizar, tanto como avisos particulares ou avisos para o geral (alunos e/ou professores), como datas que não haverão aulas, pagamentos atrasados , novos matérias disponibilizadas, etc..|Médio|RN09|
+|RF09|Eu, como administrador, poderei realizar consultas e manipulação dos dados dos alunos,professores e aulas.|Alta|RF01,RN01|
+|RF10|Eu, como administrador, devo realizar o cadastro das turmas informando a data de inicio, a data de termino e os professores responsáveis.|Alto|RF05,RN02|
+|RF11|Eu, como administrador, devo o professor a determinada turma para um determinado curso|Alto|RF01,RNF03|
+|RF12|Eu, como administrador, devo gerar relatórios de como está o progresso das turmas, para análise futura do curso.|Baixo||
 
 **Regras de negócio**
 
