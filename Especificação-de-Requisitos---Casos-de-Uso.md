@@ -24,6 +24,12 @@ Versão |Responsável |Data |Alterações|
 ### Subsistema Gestão
 ![](https://raw.githubusercontent.com/yagozt/yagozt.github.io/master/DCasosdeUso2.png)
 
+## Casos de Uso Cadastrais
+|Caso de Uso Ações Possíveis|Observações|Requisitos|Classes|
+|---|---|---|---|
+|**Cadastrar aluno**|I,A,C,E|[I] Informar: Nome, CPF, Data Nascimento,telefone,endereço, sexo.|Aluno|
+|**Cadastrar Curso**|I,A,C,E|[I] Informar: Nome, Quantidade de aluno.[E]Não excluir curso com turma associada.|Curso|
+|**Cadastrar Disciplina**|I,A,C,E|[I] Informar: Nome, Horas.[E]Não excluir disciplina com turma associada,Não excluir disciplina com curso associado.|Disciplina|
 
 **Subsistema: Gestão**<br>
 **Caso de uso Efetuar Matrícula**
